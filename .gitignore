@@ -1,26 +1,24 @@
-﻿# 构建产物
-tmp/
-*.aux
-*.toc
-*.out
-*.log
-*.synctex.gz
+﻿# 只跟踪编译书稿所需的源文件、实际引用的插图和自动构建配置。
+# 新增编译依赖时，核对实际引用后再逐项加入白名单。
+*
 
-# 审读报告（内部）
-reviews/
+!/.gitignore
+!/把经历变成证据-初稿.tex
+!/messages.tex
 
-# 原始素材（未授权公开）
-帖子*.txt
-帖子*.pdf
-帖子*.png
-采访.txt
-谈心.txt
+!/.github/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/build.yml
 
-# 历史存档
-存档-*.pdf
-
-# 编译产物与已弃用的位图 PDF
-把经历变成证据-初稿.pdf
-assets/svg/*.pdf
-*.lof
-*.lot
+!/assets/
+/assets/*
+!/assets/pdf/
+/assets/pdf/*
+!/assets/pdf/evidence_chain.pdf
+!/assets/pdf/exploration_convergence.pdf
+!/assets/pdf/four_stages.pdf
+!/assets/pdf/offer_decision_tree.pdf
+!/assets/pdf/onboarding_90_days.pdf
+!/assets/pdf/role_match_matrix.pdf
