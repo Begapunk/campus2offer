@@ -1,13 +1,25 @@
 ﻿# 只跟踪编译书稿所需的源文件、实际引用的插图和自动构建配置。
-# 新增编译依赖时，核对实际引用后再逐项加入白名单。
+# 仓库说明、维护规范及 Issue／PR 模板为明确保留的例外；新增文件逐项加入白名单。
 *
 
 !/.gitignore
 !/把经历变成证据-初稿.tex
 !/messages.tex
+!/README.md
+!/CONTRIBUTING.md
+!/LICENSE
+!/维护指南.md
+!/编辑说明.md
 
 !/.github/
 /.github/*
+!/.github/PULL_REQUEST_TEMPLATE.md
+!/.github/ISSUE_TEMPLATE/
+/.github/ISSUE_TEMPLATE/*
+!/.github/ISSUE_TEMPLATE/config.yml
+!/.github/ISSUE_TEMPLATE/content.md
+!/.github/ISSUE_TEMPLATE/errata.md
+!/.github/ISSUE_TEMPLATE/topic.md
 !/.github/workflows/
 /.github/workflows/*
 !/.github/workflows/build.yml
